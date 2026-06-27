@@ -1,8 +1,0 @@
-digraph G {
-"map" -> "drone_base_link"[label=" Broadcaster: default_authority\nAverage rate: 156.553\nBuffer length: 5.014\nMost recent transform: 1782574388.269005\nOldest transform: 1782574383.254742\n"];
-"drone_base_link_frd" -> "lidar"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
-edge [style=invis];
- subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
-"Recorded at time: 1782574388.2729516"[ shape=plaintext ] ;
-}->"drone_base_link_frd";
-}
